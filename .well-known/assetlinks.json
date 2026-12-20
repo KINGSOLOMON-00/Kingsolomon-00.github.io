@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.fibokids.app",
+        "sha256_cert_fingerprints": ["61:1E:6B:CE:E6:9D:25:1D:97:FC:B5:5B:FA:83:7C:C3:9C:F8:EA:AE:C7:49:36:B8:67:3A:0F:84:89:B5:CE:42"]
+      }
+    }]
